@@ -1,0 +1,412 @@
+/* ============================================================
+   GLOBAL — fond sombre dégradé noir/rouge façon Fingent
+   ============================================================ */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0a0a0a;
+    background-image:
+        radial-gradient(ellipse 80% 60% at 80% 60%, rgba(180, 20, 20, 0.45) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 40% at 20% 80%, rgba(140, 10, 10, 0.3) 0%, transparent 60%);
+    background-attachment: fixed;
+    color: #f0f0f0;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* ============================================================
+   CONTAINER
+   ============================================================ */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ============================================================
+   TYPOGRAPHIE
+   ============================================================ */
+h1 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    color: #e0e0e0;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 10px;
+    color: #b0b0b0;
+}
+
+/* ============================================================
+   LIENS
+   ============================================================ */
+a {
+    color: #e05555;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+a:hover {
+    opacity: 0.75;
+}
+
+/* ============================================================
+   HEADER & FOOTER — effet glass
+   ============================================================ */
+header, footer {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 20px 0;
+    text-align: center;
+}
+
+header {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer {
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #888;
+    font-size: 0.875rem;
+}
+
+/* ============================================================
+   CARTES PROJET — glassmorphism
+   ============================================================ */
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow:
+        0 4px 24px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Reflet subtil en haut à gauche */
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        0 12px 40px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(200, 40, 40, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    border-color: rgba(200, 40, 40, 0.4);
+}
+
+/* ============================================================
+   VIDÉOS
+   ============================================================ */
+.project-video {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================================================
+   BOUTON — accent rouge
+   ============================================================ */
+.button {
+    display: inline-block;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #c0392b 0%, #922b21 100%);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 16px rgba(180, 30, 30, 0.4);
+    transition: box-shadow 0.3s, transform 0.2s, opacity 0.2s;
+}
+
+.button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(180, 30, 30, 0.55);
+}
+
+.button:active {
+    transform: translateY(0);
+}
+
+/* ============================================================
+   BADGE / HASHTAG style #ClientReview
+   ============================================================ */
+.badge {
+    display: inline-block;
+    padding: 5px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 0.8rem;
+    color: #e0e0e0;
+    letter-spacing: 0.03em;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ============================================================
+   NOTE / RATING — style étoiles rouges
+   ============================================================ */
+.rating-score {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.stars {
+    color: #cc2222;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+}
+
+.rating-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+.rating-item {
+    text-align: center;
+    padding: 8px 4px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.rating-item:last-child {
+    border-right: none;
+}
+
+.rating-item strong {
+    display: block;
+    font-size: 1rem;
+    color: #fff;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+/* ============================================================
+   CITATION — style guillemets Fingent
+   ============================================================ */
+blockquote {
+    font-size: 1.25rem;
+    color: #f5f5f5;
+    font-style: italic;
+    text-align: center;
+    margin: 24px 0;
+    padding: 0 20px;
+    line-height: 1.7;
+}
+
+/* ============================================================
+   FORMULAIRE DE CONTACT — glassmorphism
+   ============================================================ */
+
+/* Wrapper section */
+section {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Carte glass autour du formulaire */
+form {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 36px 32px;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Reflet haut de la carte */
+form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+}
+
+/* Label implicite via placeholder — inputs & textarea partagent la même base */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #f0f0f0;
+    outline: none;
+    transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+    resize: none;
+}
+
+form input[type="text"]::placeholder,
+form input[type="email"]::placeholder,
+form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+/* Focus — anneau rouge subtil */
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form textarea:focus {
+    border-color: rgba(192, 57, 43, 0.7);
+    background: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.18);
+}
+
+/* Textarea */
+form textarea {
+    min-height: 140px;
+    line-height: 1.6;
+}
+
+/* Bouton submit */
+form button[type="submit"] {
+    width: 100%;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #c0392b 0%, #922b21 100%);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(180, 30, 30, 0.4);
+    transition: transform 0.2s, box-shadow 0.25s, opacity 0.2s;
+    margin-top: 4px;
+}
+
+form button[type="submit"]:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(180, 30, 30, 0.55);
+}
+
+form button[type="submit"]:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 12px rgba(180, 30, 30, 0.35);
+}
+
+/* Titre de section au-dessus du formulaire */
+section h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+/* Message de confirmation / erreur (optionnel) */
+.form-message {
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+.form-message.success {
+    background: rgba(30, 120, 60, 0.2);
+    border: 1px solid rgba(50, 180, 90, 0.3);
+    color: #6ee89a;
+}
+
+.form-message.error {
+    background: rgba(180, 30, 30, 0.2);
+    border: 1px solid rgba(220, 50, 50, 0.3);
+    color: #f08080;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 768px) {
+    header {
+        text-align: left;
+        padding: 20px;
+    }
+
+    .project-card {
+        margin-bottom: 15px;
+    }
+
+    .rating-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rating-item:nth-child(2) {
+        border-right: none;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    form {
+        padding: 24px 20px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+}

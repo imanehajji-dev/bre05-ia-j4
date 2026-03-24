@@ -1,0 +1,40 @@
+Exercice d'analyse de consignes﻿
+
+Voici un exemple de consignes que vous aviez eu lors d'un exercice de soutien : reformulez là avec vos mots et confrontez votre compréhension à celle de l'IA. L'IA ne doit pas vous fournir de code, uniquement vous indiquer si ce que vous envisagez de faire est bon ou pas.
+
+La consigne à analyser :
+﻿
+Étape 1 : Mise en place du Routeur﻿
+
+Voici la liste des routes et des méthodes correspondantes :
+
+index.php?route=show_user-> la méthode show() du UserController
+
+index.php?route=create_user-> la méthode create() du UserController
+
+index.php?route=check_create_user-> la méthode checkCreate() du UserController
+
+index.php?route=update_user-> la méthode update() du UserController
+
+index.php?route=check_update_user-> la méthode checkUpdate() du UserController
+
+index.php?route=delete_user-> la méthode delete() du UserController
+
+Dans tous les autres cas : la méthode list() du UserController
+
+Pour le moment, vous n'avez pas de controller, du coup dans les accolades de vos conditions, notez simplement en commentaire le nom du controller et de la méthode qui devra être appelée.
+
+
+J’ai un exercice à résoudre, je dois mettre en place le routeur, dont la liste des routes et méthodes est index.php?route=show_user-> la méthode show() du UserController
+
+index.php?route=create_user-> la méthode create() du UserController
+
+index.php?route=check_create_user-> la méthode checkCreate() du UserController
+
+index.php?route=update_user-> la méthode update() du UserController
+
+index.php?route=check_update_user-> la méthode checkUpdate() du UserController
+
+index.php?route=delete_user-> la méthode delete() du UserController
+
+Dans tous les autres cas : par défaut on fait appel à la méthode list() du UserController. Pour le mome,t j'ai pas  de controller, du coup dans les accolades des conditions, je note simplement en commentaire le nom du controller et de la méthode qui devra être appelée. Sans me coder l’exercice, indique moi si mon raisonnement est bon ou pas. 
